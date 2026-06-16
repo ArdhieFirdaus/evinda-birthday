@@ -1,0 +1,15 @@
+{
+  "name": "birthday-surpise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static birthday surprise site",
+  "scripts": {
+    "build": "node scripts/build-static.mjs",
+    "dev": "http-server . -p 5500",
+    "start": "http-server . -p 5500",
+    "serve": "http-server . -p 5500"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
